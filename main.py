@@ -11,7 +11,7 @@ from langchain_tavily import TavilySearch
 
 
 llm = ChatOpenAI(model="openai/gpt-5", base_url="https://openrouter.ai/api/v1")
-tools = [search]
+tools = [TavilySearch()]
 agent = create_agent(model=llm, tools=tools)
 
 def main():
